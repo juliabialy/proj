@@ -1,0 +1,49 @@
+.page-root {
+  background-color: #F6F7FB;
+}
+
+.title {
+  color: #333333;
+  font-size: 32;
+  font-weight: bold;
+  horizontal-options: center;
+}
+
+.subtitle {
+  color: #666666;
+  font-size: 14;
+  horizontal-options: center;
+}
+
+.input {
+  font-size: 16;
+  color: #333333;
+}
+
+.primary-btn {
+  color: White;
+  font-size: 18;
+  height: 55;
+}
+
+.ghost-btn {
+  color: #4A90E2;
+  font-size: 16;
+}
+
+.error {
+  color: #E94B77;
+  font-size: 14;
+  horizontal-options: center;
+}
+
+.muted {
+  color: #888888;
+  font-size: 14;
+}
+
+.link {
+  color: #4A90E2;
+  font-size: 14;
+  text-decoration: underline;
+}
